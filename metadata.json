@@ -1,0 +1,6 @@
+{
+  "name": "KOMA CLIENT 1.0",
+  "description": "KOMA CLIENT 1.0 studio and release generator for Minecraft 1.8.9 (Forge 11.15.1.2318, Java 8, Gradle). Configure PvP modules, edit HUD layouts, tune performance presets, inspect launcher manifests, and export the full Java source project and resource pack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "komaclient",
+    "name": "KOMA CLIENT",
+    "description": "KOMA CLIENT 4.0 — Ultra-clean flat 2D ClickGUI, 43 PvP & HUD modules, tabbed custom chat with Tab-autocomplete, full Persian RTL support (Vazirmatn), HUD Editor, and performance optimizer compatible with all Minecraft 1.8.9 Forge builds (11.15.1.1764+).",
+    "version": "${version}",
+    "mcversion": "[1.8.8,1.8.9]",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["KOMA Team"],
+    "credits": "Built for Minecraft Forge 11.15.1.2318 (LGPL 2.1). No unauthorized third-party binaries bundled.",
+    "logoFile": "assets/komaclient/textures/gui/koma_logo.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

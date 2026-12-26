@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "profileName": "default_profile",
+  "performance": {
+    "preset": "MEDIUM",
+    "renderDistance": 10,
+    "maxFps": 260,
+    "particleSetting": 1,
+    "ambientOcclusion": 1,
+    "useVbos": true,
+    "fastGraphics": true,
+    "entityShadows": false,
+    "cloudsMode": 0,
+    "mipmapLevels": 2,
+    "guiAnimations": true,
+    "showPerfOverlay": false
+  },
+  "modules": {
+    "fps_counter": { "enabled": true, "keyCode": 0, "settings": { "suffix": "true", "bg": "true", "color": "0" } },
+    "cps_counter": { "enabled": true, "keyCode": 0, "settings": { "show_rmb": "true", "bg": "true", "sep": "0" } },
+    "ping_display": { "enabled": true, "keyCode": 0, "settings": { "dyn_color": "true", "bg": "true" } },
+    "keystrokes": { "enabled": true, "keyCode": 0, "settings": { "mouse": "true", "space": "true", "cps": "true", "color": "0" } },
+    "armor_hud": { "enabled": true, "keyCode": 0, "settings": { "layout": "0", "durability": "1", "held": "false" } },
+    "potion_hud": { "enabled": true, "keyCode": 0, "settings": { "bg": "true", "amp": "true", "blink": "10.0" } },
+    "coordinates_hud": { "enabled": true, "keyCode": 0, "settings": { "biome": "true", "compact": "false", "bg": "true" } },
+    "direction_hud": { "enabled": true, "keyCode": 0, "settings": { "deg": "true", "bg": "true" } },
+    "combo_counter": { "enabled": true, "keyCode": 0, "settings": { "timeout": "4.0", "bg": "true" } },
+    "custom_crosshair": { "enabled": true, "keyCode": 0, "settings": { "shape": "0", "size": "5.0", "gap": "2.0", "thick": "1.0", "dot": "false", "outline": "true", "color": "0" } },
+    "zoom": { "enabled": true, "keyCode": 46, "settings": { "fov": "22.0", "smooth": "true", "sens": "true", "cinematic": "false" } },
+    "toggle_sprint": { "enabled": true, "keyCode": 19, "settings": { "hud": "true", "resume": "true" } },
+    "toggle_sneak": { "enabled": false, "keyCode": 47, "settings": { "release_gui": "true", "hud": "true" } },
+    "boss_bar": { "enabled": true, "keyCode": 0, "settings": { "bar": "true", "text": "true", "color": "0" } },
+    "custom_chat": { "enabled": true, "keyCode": 0, "settings": { "time": "true" } },
+    "performance": { "enabled": true, "keyCode": 0, "settings": {} }
+  },
+  "hud": {
+    "fps": { "xPercent": 2.0, "yPercent": 3.0, "scale": 1.0, "opacity": 0.92, "visible": true },
+    "cps": { "xPercent": 2.0, "yPercent": 8.5, "scale": 1.0, "opacity": 0.92, "visible": true },
+    "ping": { "xPercent": 2.0, "yPercent": 14.0, "scale": 1.0, "opacity": 0.92, "visible": true },
+    "combo": { "xPercent": 2.0, "yPercent": 19.5, "scale": 1.0, "opacity": 0.92, "visible": true },
+    "coords": { "xPercent": 2.0, "yPercent": 26.5, "scale": 0.95, "opacity": 0.9, "visible": true },
+    "keystrokes": { "xPercent": 2.0, "yPercent": 43.0, "scale": 0.95, "opacity": 0.92, "visible": true },
+    "potions": { "xPercent": 2.0, "yPercent": 73.0, "scale": 0.95, "opacity": 0.92, "visible": true },
+    "direction": { "xPercent": 41.0, "yPercent": 2.5, "scale": 1.0, "opacity": 0.92, "visible": true },
+    "armor": { "xPercent": 88.0, "yPercent": 64.0, "scale": 0.95, "opacity": 0.94, "visible": true },
+    "status": { "xPercent": 2.0, "yPercent": 92.0, "scale": 0.95, "opacity": 0.9, "visible": true }
+  }
+}

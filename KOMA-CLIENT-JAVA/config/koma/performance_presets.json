@@ -1,0 +1,38 @@
+{
+  "LOW": {
+    "renderDistance": 6,
+    "maxFps": 260,
+    "particleSetting": 2,
+    "ambientOcclusion": 0,
+    "useVbos": true,
+    "fastGraphics": true,
+    "entityShadows": false,
+    "cloudsMode": 0,
+    "mipmapLevels": 0,
+    "guiAnimations": false
+  },
+  "MEDIUM": {
+    "renderDistance": 10,
+    "maxFps": 260,
+    "particleSetting": 1,
+    "ambientOcclusion": 1,
+    "useVbos": true,
+    "fastGraphics": true,
+    "entityShadows": false,
+    "cloudsMode": 0,
+    "mipmapLevels": 2,
+    "guiAnimations": true
+  },
+  "HIGH": {
+    "renderDistance": 14,
+    "maxFps": 260,
+    "particleSetting": 0,
+    "ambientOcclusion": 2,
+    "useVbos": true,
+    "fastGraphics": false,
+    "entityShadows": true,
+    "cloudsMode": 1,
+    "mipmapLevels": 4,
+    "guiAnimations": true
+  }
+}

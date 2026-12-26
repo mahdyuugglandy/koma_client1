@@ -1,0 +1,68 @@
+name: Build KOMA CLIENT 4.0 (Forge 1.8.9)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Compile MC 1.8.9 Forge JAR
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: KOMA-CLIENT-JAVA
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Eclipse Temurin JDK 8
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '8'
+
+      - name: Cache Gradle & Forge Dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-forge189-gradle4103-${{ hashFiles('KOMA-CLIENT-JAVA/build.gradle', 'KOMA-CLIENT-JAVA/gradle.properties', 'KOMA-CLIENT-JAVA/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-forge189-gradle4103-
+
+      - name: Make Gradle Wrapper Executable
+        run: chmod +x ./gradlew
+
+      - name: Verify Java 8 Environment
+        run: java -version
+
+      - name: Setup Forge 1.8.9 Workspace & Build JAR
+        env:
+          GRADLE_OPTS: -Xmx3G -XX:+UseG1GC -Dorg.gradle.daemon=false
+        run: ./gradlew setupDecompWorkspace build --no-daemon --stacktrace
+
+      - name: List Built JARs
+        run: ls -lh build/libs/
+
+      - name: Upload Compiled JAR Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KOMA-CLIENT-4.0.0-mc1.8.9
+          path: KOMA-CLIENT-JAVA/build/libs/*.jar
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Create GitHub Release (on v* tag)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: KOMA-CLIENT-JAVA/build/libs/*.jar
+          generate_release_notes: true
